@@ -1,0 +1,119 @@
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/appsettings.Development.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/appsettings.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/myapi.staticwebassets.endpoints.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/myapi
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/myapi.deps.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/myapi.runtimeconfig.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/myapi.dll
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/myapi.pdb
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/myapi.csproj.AssemblyReference.cache
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/myapi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/myapi.AssemblyInfoInputs.cache
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/myapi.AssemblyInfo.cs
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/myapi.csproj.CoreCompileInputs.cache
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/myapi.MvcApplicationPartsAssemblyInfo.cs
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/myapi.MvcApplicationPartsAssemblyInfo.cache
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/scopedcss/bundle/myapi.styles.css
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/staticwebassets.build.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/staticwebassets.build.json.cache
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/staticwebassets.development.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/myapi.csproj.Up2Date
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/myapi.dll
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/refint/myapi.dll
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/myapi.pdb
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/myapi.genruntimeconfig.cache
+/Users/nicolasgonzaba/Documents/CodeStack/Level 2/L2 Homework/GonzabaNC#2-AllForOne/myapi/obj/Debug/net9.0/ref/myapi.dll
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\appsettings.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\myapi.staticwebassets.endpoints.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\myapi.exe
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\myapi.deps.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\myapi.runtimeconfig.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\myapi.dll
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\myapi.pdb
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.csproj.AssemblyReference.cache
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.AssemblyInfoInputs.cache
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.AssemblyInfo.cs
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.csproj.CoreCompileInputs.cache
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.sourcelink.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\scopedcss\bundle\myapi.styles.css
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.csproj.Up2Date
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.dll
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\refint\myapi.dll
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.pdb
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\myapi.genruntimeconfig.cache
+C:\Users\mbryc\Downloads\GonzabaNC-2-AllForOne\myapi\obj\Debug\net9.0\ref\myapi.dll
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\appsettings.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\MACKBAPI#2.staticwebassets.runtime.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\MACKBAPI#2.staticwebassets.endpoints.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\MACKBAPI#2.exe
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\MACKBAPI#2.deps.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\MACKBAPI#2.runtimeconfig.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\MACKBAPI#2.dll
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\MACKBAPI#2.pdb
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\myapi.csproj.AssemblyReference.cache
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\myapi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\myapi.AssemblyInfoInputs.cache
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\myapi.AssemblyInfo.cs
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\myapi.csproj.CoreCompileInputs.cache
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\MACKBAPI#2.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\MACKBAPI#2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\myapi.sourcelink.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\scopedcss\bundle\MACKBAPI#2.styles.css
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\myapi.csproj.Up2Date
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\MACKBAPI#2.dll
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\refint\MACKBAPI#2.dll
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\MACKBAPI#2.pdb
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\myapi.genruntimeconfig.cache
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\ref\MACKBAPI#2.dll
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\compressed\n3oqgser4s-ujqv8zn5kv.gz
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\compressed\8bajqpcr6j-10z90dku2h.gz
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\compressed\hj2cvvo3du-2v6ye8mc8z.gz
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\compressed\4voer72gum-uks2ksx436.gz
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\compressed\qg8dp4bqca-4ureik0y9c.gz
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\compressed\oqkmrkf0pu-bhamn085ba.gz
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\compressed\ku08ncy00t-e45j5ah3i6.gz
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\compressed\cv2zm6v97h-0b9t55dn2q.gz
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\compressed\z175af3dg5-vg0nakhtd9.gz
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\compressed\678bs4ms3d-2t84m9r5a1.gz
+C:\Users\mbryc\Downloads\MACKBAPI#2\myapi\obj\Debug\net9.0\compressed\lbhjy3v18y-9c0zxhbt18.gz

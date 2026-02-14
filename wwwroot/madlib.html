@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Madlib</title>
+</head>
+
+<body>
+    <h1>Madlib Maker</h1>
+    <input type="text" id="yourName" placeholder="Your name" />
+    <input type="text" id="mood" placeholder="Mood" />
+    <input type="text" id="food" placeholder="Food" />
+    <input type="text" id="animal" placeholder="Animal" />
+    <input type="text" id="adjective" placeholder="Adjective" />
+    <input type="text" id="item" placeholder="Item" />
+    <input type="text" id="place" placeholder="Place" />
+    <input type="text" id="activity" placeholder="Activity" />
+    <button id="buildBtn">Create Story</button>
+    <p id="result"></p>
+    <p><a href="index.html">Back to home</a></p>
+    <script>
+        document.getElementById('buildBtn').addEventListener('click', async() => {
+            const params = [
+                'yourName', 'mood', 'food', 'animal', 'adjective', 'item', 'place', 'activity'
+            ].map(id => encodeURIComponent(document.getElementById(id).value || ''));
+            if (params.some(p => !p)) return;
+            const url = `/api/MadLib/MadLib/${params.join('/')}`;
+            const res = await fetch(url);
+            const text = await res.text();
+            document.getElementById('result').textContent = text;
+        });
+    </script>
+</body>
+
+</html>

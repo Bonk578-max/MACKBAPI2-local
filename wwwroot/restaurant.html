@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Picker</title>
+</head>
+
+<body>
+    <h1>Restaurant Picker</h1>
+    <input type="text" id="category" placeholder="Enter a category (e.g. vegan, steakhouse)" />
+    <button id="pickBtn">Pick a restaurant</button>
+    <p id="result"></p>
+    <p><a href="index.html">Back to home</a></p>
+    <script>
+        document.getElementById('pickBtn').addEventListener('click', async() => {
+            const cat = encodeURIComponent(document.getElementById('category').value);
+            if (!cat) return;
+            const res = await fetch(`/api/ResturantPicker/SteakhouseVeganOrStreetFood/${cat}`, {
+                method: 'POST'
+            });
+            const text = await res.text();
+            document.getElementById('result').textContent = text;
+        });
+    </script>
+</body>
+
+</html>

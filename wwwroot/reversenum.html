@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Reverse Numbers</title>
+</head>
+
+<body>
+    <h1>Reverse Digits</h1>
+    <input type="number" id="digits" placeholder="Enter a number" />
+    <button id="revBtn">Reverse</button>
+    <p id="result"></p>
+    <p><a href="index.html">Back to home</a></p>
+    <script>
+        document.getElementById('revBtn').addEventListener('click', async() => {
+            const n = document.getElementById('digits').value;
+            if (!n) return;
+            const res = await fetch(`/api/ReverseNum/ReverseItNum/${n}`);
+            const text = await res.text();
+            document.getElementById('result').textContent = text;
+        });
+    </script>
+</body>
+
+</html>

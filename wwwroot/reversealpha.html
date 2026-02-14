@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Reverse AlphaNumeric</title>
+</head>
+
+<body>
+    <h1>Reverse AlphaNumeric String</h1>
+    <input type="text" id="inputStr" placeholder="Enter letters or numbers" />
+    <button id="revBtn">Reverse</button>
+    <p id="result"></p>
+    <p><a href="index.html">Back to home</a></p>
+    <script>
+        document.getElementById('revBtn').addEventListener('click', async() => {
+            const s = encodeURIComponent(document.getElementById('inputStr').value);
+            if (!s) return;
+            const res = await fetch(`/api/ReverseAlphaNum/ReverseAlphaNum/${s}`);
+            const text = await res.text();
+            document.getElementById('result').textContent = text;
+        });
+    </script>
+</body>
+
+</html>

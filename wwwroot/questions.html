@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Asking Questions</title>
+</head>
+
+<body>
+    <h1>Asking Questions</h1>
+    <input type="text" id="userName" placeholder="Your name" />
+    <input type="text" id="userTime" placeholder="Time of day" />
+    <button id="askBtn">Submit</button>
+    <p id="result"></p>
+    <p><a href="index.html">Back to home</a></p>
+    <script>
+        document.getElementById('askBtn').addEventListener('click', async() => {
+            const name = encodeURIComponent(document.getElementById('userName').value);
+            const time = encodeURIComponent(document.getElementById('userTime').value);
+            if (!name || !time) return;
+            const res = await fetch(`/api/AskingQuestions/Questions/${name}/${time}`);
+            const text = await res.text();
+            document.getElementById('result').textContent = text;
+        });
+    </script>
+</body>
+
+</html>

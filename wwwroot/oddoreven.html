@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Odd or Even</title>
+</head>
+
+<body>
+    <h1>Odd or Even Checker</h1>
+    <input type="number" id="number" placeholder="Enter a number" />
+    <button id="checkBtn">Check</button>
+    <p id="result"></p>
+    <p><a href="index.html">Back to home</a></p>
+    <script>
+        document.getElementById('checkBtn').addEventListener('click', async() => {
+            const n = document.getElementById('number').value;
+            if (!n) return;
+            const res = await fetch(`/api/OddOrEven/OddOrEven/${n}`);
+            const text = await res.text();
+            document.getElementById('result').textContent = text;
+        });
+    </script>
+</body>
+
+</html>

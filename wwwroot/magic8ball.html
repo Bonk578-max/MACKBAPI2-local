@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Magic 8 Ball</title>
+</head>
+
+<body>
+    <h1>Magic 8 Ball</h1>
+    <input type="text" id="question" placeholder="Ask a yes/no question" />
+    <button id="askBtn">Ask</button>
+    <p id="result"></p>
+    <p><a href="index.html">Back to home</a></p>
+    <script>
+        document.getElementById('askBtn').addEventListener('click', async() => {
+            const q = encodeURIComponent(document.getElementById('question').value);
+            if (!q) return;
+            const res = await fetch(`/api/Magic8Ball/Fortune/${q}`, {
+                method: 'POST'
+            });
+            const text = await res.text();
+            document.getElementById('result').textContent = text;
+        });
+    </script>
+</body>
+
+</html>
